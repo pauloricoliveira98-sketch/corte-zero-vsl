@@ -105,15 +105,19 @@
   <!-- SCRIPT PANDA -->
   <script src="https://player.pandavideo.com.br/api.v2.js"></script>
   <script>
-    const player = new PandaPlayer(
-      'panda-ae18aac8-c020-47f6-9d93-c988a1abe66c',
-      {
-        onReady() {
-          player.loadButtonInTime({ fetchApi: true });
-        }
+  const player = new PandaPlayer(
+    'panda-ae18aac8-c020-47f6-9d93-c988a1abe66c',
+    {
+      onReady() {
+        player.loadButtonInTime({ fetchApi: true });
+
+        // EVENTO VIEWCONTENT
+        fbq('track', 'ViewContent');
       }
-    );
-  </script>
+    }
+  );
+</script>
 
 </body>
 </html>
+
